@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Creative Herobanner</title>
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+margin:0;
+}
+
+li{
+list-style:none;
+}
+body{
+  font-family: "Roboto", sans-serif;
+}
+
+.container{
+width:85%;
+height:70px;
+margin:0 auto;
+display:flex;
+justify-content:space-between;
+}
+
+.MainDiv img{
+width:200px;
+margin-top:20px;
+}
+
+.MainDiv .Services ul{
+display:flex;
+gap:5px;
+font-size:18px;
+margin-top:28px;
+}
+
+.MainDiv .Services ul li{
+width:100px;
+}
+
+
+.MainDiv .Services a{
+text-decoration:none;
+background:#E9BB71;
+padding:15px 30px;
+color:#000;
+margin-top:-12px;
+border-radius:10px;
+}
+
+.MainDiv .Services a:hover i{
+transform:rotate(-45deg);
+transition:0.3s;
+}
+
+.Herobanner{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.Herobanner .image-one img{
+width:70%;
+}
+
+.Herobanner .image-one img{
+transform:scaleX(-1);
+}
+
+.Herobanner .image-two img{
+margin-top:30px;
+transform:scaleX();
+width:420px;
+}
+
+.Herobanner .content h1{
+font-size:45px;
+text-align:center;
+line-height:1.5;
+margin-top:80px;
+}
+
+
+.Herobanner .content p{
+font-size:20px;
+text-align:center;
+line-height:1.5;
+color:gray;
+}
+
+.Herobanner .content img{
+margin-left:40%;
+width:190px;
+animation:circle 2s linear infinite;
+}
+
+
+@keyframes circle{
+to{
+transform:rotate(360deg);
+}
+from{
+transform:rotate(0deg);
+}
+}
+
+.content a{
+    display: inline-block;
+    margin-left: 200px;   
+    margin-right: -190px;   
+    text-decoration:none;
+    background:#E9BB71;
+    padding:15px 30px;
+    color:#000;
+    border-radius:10px;
+	margin-top:30px;
+}
+
+.content a:hover{
+    box-shadow: 0 0 10px blue;
+}
+
+
+.Services ul li{
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Services ul li:hover{
+    text-shadow: 0 0 10px blue;   
+transform:scale(1.1);
+}
+
+.services .box h1{
+font-size:24px;
+padding-top:20px;
+margin-left:30px;
+font-weight:600;
+}
+
+.services .box p{
+margin-left:30px;
+color:gray;
+margin-top:15px;
+width:60%;
+font-size:18px;
+line-height:1.3;
+}
+
+.services .box img{
+width:45px;
+margin-left:30px;
+margin-top:60px;
+transition:0.3s;
+}
+
+.services .box a{
+padding:15px 15px;
+text-decoration:none;
+color:#fff;
+border-radius:50px;
+display:inline-block;
+margin-top:30px;
+margin-left:30px;
+width:120px;
+border:1px solid gray;
+color:#000;
+}
+
+.services .box a:hover i{
+transform:rotate(0deg);
+color:#fff;
+}
+
+.services .box a i{
+}
+
+
+.services .box a:hover {
+background:#0752C5;
+transition:0.3s;
+color:#fff;
+box-shadow:0 0 12px 0  blue;
+}
+
+.services .box a:hover i{
+transform:rotate(-40deg);
+}
+
+
+
+.services .box:hover img{
+animation-name: Aman;
+animation-timing-function: ease-in-out;
+animation-duration: 0.4s;
+animation-iteration-count: 1;
+transition:0.3s;
+}
+
+@keyframes Aman{
+10%{
+transform:translateY(-20px);
+}
+50%{
+transform:skew(15deg);
+}
+80%{
+transform:rotate(10deg);
+}
+100%{
+transform:translate(0);
+}
+}
+
+
+.services .box a i{
+margin-left:10px;
+transition:0.4s;
+}
+
+.AboutUs .content h1{
+margin-left:80px;
+font-size:150px;
+}
+
+.AboutUs .content p{
+margin-left:650px;
+width:50%;
+line-height:2;
+color:gray;
+font-size:18px;
+}
+
+.AboutUs .image img{
+width:450px;
+margin-top:-200px;
+animation:hand 4s linear infinite;
+}
+
+
+@keyframes hand{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-90px);
+}
+100%{
+transform:translateY(0);
+}
+}
+
+
+.AboutUs .button img{
+margin-left:px;
+width:200px;
+margin-top:-900px;
+}
+
+.AboutUs .button h1{
+font-size:160px;
+margin-top:-120px;
+}
+
+.AboutUs .button h2{
+margin-left:250px;
+margin-top:-260px;
+width:70%;
+font-size:32px;
+}
+
+.AboutUs .button p{
+margin-left:255px;
+width:100%;
+margin-top:20px;
+line-height:1.3;
+font-size:18px;
+color:gray;
+}
+
+
+.AboutUs .button a:hover{
+background:#0752C5;
+color:#fff;
+}
+
+.AboutUs .button a:hover i{
+transform:rotate(-45deg);
+transition:0.3s;
+}
+
+.AboutUs .button a{
+border:1px solid gray;
+padding:20px 25px;
+margin-left:260px;
+margin-top:40px;
+display:inline-block;
+width:130px;
+border-radius:50px;
+text-align:center;
+text-decoration:none;
+color:#000;
+font-weight:700;
+transition:0.3s;
+}
+
+.LatestServices .text span{
+margin-left:10px;
+font-size:18px;
+font-weight:600;
+}
+
+.LatestServices .text h1{
+padding:10px;
+font-size:50px;
+}
+
+.LatestServices .text p{
+padding:10px;
+font-size:18px;
+color:gray;
+}
+
+.LatestServices .text a{
+padding:20px 25px;
+display:inline-block;
+border:1px solid gray;
+margin-left:10px;
+border-radius:50px;
+text-decoration:none;
+color:#000;
+font-weight:700;
+transition:0.3s;
+margin-top:20px;
+}
+
+
+.LatestServices .text a:hover{
+background:#0752C5;
+color:#fff;
+}
+
+.LatestServices .text a:hover i{
+transform:rotate(-45deg);
+transition:0.3s;
+}
+
+.LatestServices .box li{
+font-size:60px;
+margin-top:40px;
+margin-left:30px;
+}
+
+.LatestServices .box h1{
+margin-left:40px;
+margin-top:50px;
+font-size:38px;
+}
+
+.LatestServices .box p{
+margin-left:40px;
+width:70%;
+margin-top:15px;
+line-height:1.6;
+color:gray;
+}
+
+.LatestServices .box a{
+margin-left:20px;
+padding:20px 20px;
+display:inline-block;
+margin-top:20px;
+text-decoration:none;
+color:#000;
+font-weight:700;
+}
+
+
+.LatestServices .box{
+transition:0.4s;
+}
+
+.LatestServices .box:hover{
+background:blue;
+color:#fff;
+transform:scale(0.9);
+}
+
+.LatestServices .box:hover p{
+color:#fff;
+}
+
+.LatestServices .box:hover a{
+color:#fff;
+}
+
+
+.LatestServices .box:hover li{
+animation-name: Box;
+animation-timing-function: ease-in-out;
+animation-duration: 0.4s;
+animation-iteration-count: 1;
+transition:0.3s;
+}
+
+@keyframes Box{
+10%{
+transform:translateY(-10px);
+}
+50%{
+transform:skew(20deg);
+}
+80%{
+transform:rotate(10deg);
+}
+100%{
+transform:translate(0);
+}
+}
+
+
+.images img{	
+width:480px;
+margin-top:130px;
+display:inline-block;
+padding:5px;
+height:500px;
+transition:0.3s;
+margin-left:11px;
+}
+
+
+.images img:hover{
+border:5px oneside blue;
+opacity:0.5;
+width:480px;
+}
+
+.images span{
+margin-left:30px;
+border:1px solid gray;
+padding:8px 15px;
+margin-top:10px;
+display:inline-block;
+border-radius:50px;
+font-weight:700;
+}
+
+
+.images h1{
+margin-left:30px;
+font-size:28px;
+margin-top:15px;
+}
+
+
+.LatestServices img{
+margin-top:400px;
+width:150px;
+margin-left:50px;
+animation:virus 4s linear infinite;
+}
+
+@keyframes virus{
+to{
+transform:rotate(360deg);
+}
+from{
+transform:rotate(0deg);
+}
+}
+
+.LatestServices a:hover i{
+transform:rotate(-45deg);
+transition:0.5s;
+}
+
+
+.Services ul li ul{
+padding:20px 5px;
+box-shadow:0 0 10px 0 #000;
+position:absolute;
+margin-left:-70px;
+opacity:0;
+transition:0.3s;
+border-radius:5px;
+}
+
+.Services ul li{
+position:receive;
+}
+
+.Services ul li ul{
+opacity: 0;
+transform: scaleY(0);
+transform-origin:top;
+transition: all 0.4s ease;
+}
+
+.Services ul li:hover ul{
+opacity: 1;
+transform: scaleY(1);
+color:#000;
+}
+
+
+</style>
+</head>
+<body>
+
+<!---- Started Navigation ----->
+<div class="MainDiv">
+<div class="container">
+
+<div class="logo">
+<img src="logo.svg">
+</div>
+
+<div class="Services">
+<ul>
+
+<li>Home
+<ul style="display:inline-block;">
+<li>Home 01</li>
+<li>Home 02</li>
+<li>Home 03</li>
+<li>Home 04</li>
+</ul>
+<i class="fa-solid fa-angle-down"></i></li>
+
+<li>About Us</li>
+<li>Services</li>
+<li>Pages</li>
+<li>Blog</li>
+
+<a href="" style="background:#000; color:#fff;">Connect with us</a>
+<a href="">Contect us <i class="fa-solid fa-arrow-right"></i></a>
+</ul>
+</div>
+
+</div>
+</div>
+<!---- Ended Navigation ----->
+
+
+<!---- Started Herobanner ----->
+<div class="Herobanner">
+
+<div class="image-one">
+<img src="1.png">
+</div>
+
+<div class="content" style="width:90%; height:700px; margin-left:-200px;">
+<img src="circle.png">
+<h1>We are Creative Web devlopment Company</h1>
+<p>Google Fonts (formerly known as Google Web Fonts) is a computer font and web font service owned by Google. This includes free and open source font familie</p>
+
+<div class="button"> 
+<a href="" style="background:#000; color:#fff;">Connetc with me</a>
+<a href="">Show more</a>
+</div>
+</div>
+
+<div class="image-two">
+<img src="1.png">
+</div>
+</div>
+<!---- Ended Herobanner ----->
+
+
+<!---- Started services ----->
+<div class="services" style="width:100%; height:400px; display:flex; margin-top:150px;">
+
+<div class="box" style="width:350px; height:380px; background:#F1EEFF; margin-left:25px; border-radius:10px"> 
+<img src="3.jpg">
+<h1>Lab Test Booking</h1>
+<p>Combine advanced medical expertise genuine compassion to ensure you receive.</p>
+<a href="">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:350px; height:380px; background:#F1EEFF; margin-left:25px; border-radius:10px"> 
+<img src="4.jpg">
+<h1>Insurance Support</h1>
+<p>Combine advanced medical expertise genuine compassion to ensure you receive.</p>
+<a href="">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:350px; height:380px; background:#F1EEFF; margin-left:25px; border-radius:10px"> 
+<img src="5.jpg">
+<h1>Health Blog & Tips</h1>
+<p>Combine advanced medical expertise genuine compassion to ensure you receive.</p>
+<a href="">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:350px; height:380px; background:#F1EEFF; margin-left:25px; border-radius:10px"> 
+<img src="6.jpg">
+<h1>Insurance Support</h1>
+<p>Combine advanced medical expertise genuine compassion to ensure you receive.</p>
+<a href="">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+</div>
+<!---- ended services ----->
+
+
+<!---- Started AboutUs ----->
+<div class="AboutUs" style="width:100%; height:600px; margin-top:140px;">
+
+<div class="content">  
+<h1>Our about us</h1>
+<p>At our medical center, we are committed to delivering high-quality, compassionate healthcare to
+every patient we serve. With a team of experienced doctors, advanced technology, and a patient-first approach, we ensure that your health is always in trusted hands. From Routine check-ups to specialized treatments, we offer personalized care designed to meet your unique needs.</p>
+
+<p>Your wellness is our mission — and every step we take is focused on helping you live a healthier, happier life. With a dedicated team of highly qualified doctors, nurses, and healthcare professionals, we combine modern medical technology with a Compassionate approach to patient care. Every member of our staff is focused on listening to your concerns, understanding your needs,</p>
+</div>
+
+<div class="image">
+<img src="9.jpg">
+</div>
+
+<div class="button" style="width:300px; height:200px; margin-left:650px; margin-top:-100px;"> 
+<img src="10.png">
+<h1>40</h1>
+<h2>Years Working experience</h2>
+<p>We are committed to delivering high-quality, compassionate healthcare to every patient we serve. of experienced doctors.</p>
+<a href="">Raed More <i class="fa-solid fa-arrow-right-long"></i></a>
+<img src="14.jpg" style="margin-left:670px;">
+</div>
+
+</div>
+<!---- Endes AboutUs ----->
+
+
+<!---- Started LatestServices ----->
+<div class="LatestServices" style="display:flex;">
+
+<div class="text" style="width:500px; height:600px; margin-top:500px;">
+<span>Latest Services</span>
+<h1>Services that go beyond treatment</h1>
+<p>We combine advanced medical expertise with genuine compassion to ensure you receive.</p>
+<a href="">All Treatment <i class="fa-solid fa-arrow-right-long"></i></a>
+<img src="15.jpg">
+</div>
+
+<div class="box" style="width:430px; height:450px; border:1px solid gray; margin-top:500px; border-radius:10px; margin-left:22px;">
+<li><i class="fa-solid fa-mobile-retro"></i></li>
+<h1>Women’s Health</h1>
+<p>Advanced medical expertise with genuine compassion to ensure you receive. experienced doctors, advanced technology.</p>
+<a href="">READ MORE <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:430px; height:450px; border:1px solid gray; margin-top:500px; border-radius:10px; margin-left:20px;">
+<li><i class="fa-solid fa-chair"></i></li>
+<h1>Paediatric Care</h1>
+<p>Advanced medical expertise with genuine compassion to ensure you receive. experienced doctors, advanced technology.</p>
+<a href="">READ MORE <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:430px; height:450px; border:1px solid gray; margin-top:970px; border-radius:10px; margin-left:-880px;">
+<li><i class="fa-solid fa-microscope"></i></li>
+<h1>Diagnostic Lab Tests</h1>
+<p>Advanced medical expertise with genuine compassion to ensure you receive. experienced doctors, advanced technology.</p>
+<a href="">READ MORE <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+
+<div class="box" style="width:430px; height:450px; border:1px solid gray; margin-top:970px; border-radius:10px; margin-left:19px;">
+<li><i class="fa-solid fa-person-burst"></i></li>
+<h1>Diet Consultation</h1>
+<p>Advanced medical expertise with genuine compassion to ensure you receive. experienced doctors, advanced technology.</p>
+<a href="">READ MORE <i class="fa-solid fa-arrow-right-long"></i></a>
+</div>
+</div>
+<!---- Ended LatestServices ----->
+
+
+
+<!---- Started images ----->
+<div class="images" style="width:100%; height:750px; border-bottom:1px solid gray;"> 
+<img src="11.jpg">
+<img src="12.jpg">
+<img src="13.jpg">
+
+
+<span>Barbiturates</span>
+<span style="margin-left:380px; display:inline-block;">Barbiturates</span>
+<span style="margin-left:380px; display:inline-block;">Barbiturates</span>
+
+<h1>Epidemiological Insights</h1>
+
+<h1 style="margin-left:540px; margin-top:-31px;">Patient-Centric Design</h1>
+
+
+<h1 style="margin-left:68.5%; margin-top:-31px;">Immunotherapy Research</h1>
+</div>
+<!---- Ended images ----->
+
+
+
+<div class="Clarity">
+</div>
+
+</body>
+</html>
